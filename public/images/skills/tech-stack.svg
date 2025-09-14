@@ -1,0 +1,51 @@
+<svg width="300" height="200" viewBox="0 0 300 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="skillsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FEF5E7;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FED7AA;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="300" height="200" fill="url(#skillsBg)" rx="12"/>
+  
+  <!-- React Icon -->
+  <circle cx="60" cy="60" r="25" fill="#61DAFB" opacity="0.2"/>
+  <circle cx="60" cy="60" r="20" fill="none" stroke="#61DAFB" stroke-width="2"/>
+  <ellipse cx="60" cy="60" rx="35" ry="12" fill="none" stroke="#61DAFB" stroke-width="2"/>
+  <ellipse cx="60" cy="60" rx="35" ry="12" fill="none" stroke="#61DAFB" stroke-width="2" transform="rotate(60 60 60)"/>
+  <ellipse cx="60" cy="60" rx="35" ry="12" fill="none" stroke="#61DAFB" stroke-width="2" transform="rotate(-60 60 60)"/>
+  <circle cx="60" cy="60" r="4" fill="#61DAFB"/>
+  <text x="60" y="95" font-family="Arial, sans-serif" font-size="10" fill="#2D3748" text-anchor="middle" font-weight="bold">React</text>
+  
+  <!-- Next.js Icon -->
+  <rect x="130" y="35" width="40" height="40" fill="#000000" rx="8"/>
+  <text x="150" y="58" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">N</text>
+  <text x="150" y="95" font-family="Arial, sans-serif" font-size="10" fill="#2D3748" text-anchor="middle" font-weight="bold">Next.js</text>
+  
+  <!-- TypeScript Icon -->
+  <rect x="210" y="35" width="40" height="40" fill="#3178C6" rx="8"/>
+  <text x="230" y="58" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle" font-weight="bold">TS</text>
+  <text x="230" y="95" font-family="Arial, sans-serif" font-size="10" fill="#2D3748" text-anchor="middle" font-weight="bold">TypeScript</text>
+  
+  <!-- Node.js Icon -->
+  <circle cx="60" cy="140" r="20" fill="#68A063"/>
+  <text x="60" y="147" font-family="Arial, sans-serif" font-size="12" fill="#FFFFFF" text-anchor="middle" font-weight="bold">N</text>
+  <text x="60" y="175" font-family="Arial, sans-serif" font-size="10" fill="#2D3748" text-anchor="middle" font-weight="bold">Node.js</text>
+  
+  <!-- MongoDB Icon -->
+  <ellipse cx="150" cy="140" rx="20" ry="20" fill="#47A248"/>
+  <path d="M 145 130 Q 150 125 155 130 Q 155 140 150 150 Q 145 140 145 130" fill="#FFFFFF"/>
+  <text x="150" y="175" font-family="Arial, sans-serif" font-size="10" fill="#2D3748" text-anchor="middle" font-weight="bold">MongoDB</text>
+  
+  <!-- Git Icon -->
+  <circle cx="230" cy="140" r="20" fill="#F05032"/>
+  <path d="M 220 135 L 225 130 L 235 130 L 240 135 L 235 140 L 230 145 L 225 140 Z" fill="#FFFFFF"/>
+  <text x="230" y="175" font-family="Arial, sans-serif" font-size="10" fill="#2D3748" text-anchor="middle" font-weight="bold">Git</text>
+  
+  <!-- Decorative Code Brackets -->
+  <text x="20" y="30" font-family="monospace" font-size="20" fill="#4A5568" opacity="0.3">{</text>
+  <text x="270" y="30" font-family="monospace" font-size="20" fill="#4A5568" opacity="0.3">}</text>
+  <text x="20" y="180" font-family="monospace" font-size="16" fill="#4A5568" opacity="0.3">&lt;/&gt;</text>
+  <text x="260" y="180" font-family="monospace" font-size="16" fill="#4A5568" opacity="0.3">&lt;/&gt;</text>
+</svg>

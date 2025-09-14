@@ -1,0 +1,59 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="project2Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F0FFF4;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C6F6D5;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="400" height="300" fill="url(#project2Bg)" rx="12"/>
+  
+  <!-- Mobile App Mockup -->
+  <rect x="150" y="30" width="100" height="180" fill="#2D3748" rx="20"/>
+  <rect x="160" y="50" width="80" height="140" fill="#FFFFFF" rx="8"/>
+  
+  <!-- App Header -->
+  <rect x="160" y="50" width="80" height="30" fill="#38A169" rx="8"/>
+  <text x="185" y="68" font-family="Arial, sans-serif" font-size="10" fill="#FFFFFF" text-anchor="middle">Task App</text>
+  
+  <!-- Menu Icon -->
+  <rect x="170" y="60" width="12" height="2" fill="#FFFFFF" rx="1"/>
+  <rect x="170" y="64" width="12" height="2" fill="#FFFFFF" rx="1"/>
+  <rect x="170" y="68" width="12" height="2" fill="#FFFFFF" rx="1"/>
+  
+  <!-- Task Items -->
+  <rect x="170" y="90" width="60" height="15" fill="#F7FAFC" rx="4" stroke="#E2E8F0"/>
+  <circle cx="175" cy="97" r="3" fill="#48BB78"/>
+  <text x="185" y="100" font-family="Arial, sans-serif" font-size="8" fill="#2D3748">Complete UI</text>
+  
+  <rect x="170" y="110" width="60" height="15" fill="#F7FAFC" rx="4" stroke="#E2E8F0"/>
+  <circle cx="175" cy="117" r="3" fill="#ED8936"/>
+  <text x="185" y="120" font-family="Arial, sans-serif" font-size="8" fill="#2D3748">Fix Bugs</text>
+  
+  <rect x="170" y="130" width="60" height="15" fill="#F7FAFC" rx="4" stroke="#E2E8F0"/>
+  <circle cx="175" cy="137" r="3" fill="#4299E1"/>
+  <text x="185" y="140" font-family="Arial, sans-serif" font-size="8" fill="#2D3748">Deploy App</text>
+  
+  <!-- Add Button -->
+  <circle cx="200" cy="170" r="15" fill="#38A169"/>
+  <text x="196" y="175" font-family="Arial, sans-serif" font-size="16" fill="#FFFFFF">+</text>
+  
+  <!-- Side Elements -->
+  <rect x="50" y="80" width="60" height="40" fill="#FFFFFF" rx="8" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="65" y="95" font-family="Arial, sans-serif" font-size="10" fill="#2D3748" font-weight="bold">React Native</text>
+  <text x="65" y="108" font-family="Arial, sans-serif" font-size="8" fill="#718096">Mobile App</text>
+  
+  <rect x="290" y="120" width="60" height="40" fill="#FFFFFF" rx="8" stroke="#E2E8F0" stroke-width="2"/>
+  <text x="305" y="135" font-family="Arial, sans-serif" font-size="10" fill="#2D3748" font-weight="bold">Firebase</text>
+  <text x="305" y="148" font-family="Arial, sans-serif" font-size="8" fill="#718096">Backend</text>
+  
+  <!-- Decorative Elements -->
+  <circle cx="80" cy="50" r="8" fill="#4299E1" opacity="0.3"/>
+  <circle cx="320" cy="80" r="6" fill="#ED8936" opacity="0.3"/>
+  <circle cx="100" cy="200" r="10" fill="#38A169" opacity="0.3"/>
+  
+  <!-- Title -->
+  <text x="200" y="250" font-family="Arial, sans-serif" font-size="14" fill="#2D3748" font-weight="bold" text-anchor="middle">Task Management App</text>
+  <text x="200" y="270" font-family="Arial, sans-serif" font-size="10" fill="#718096" text-anchor="middle">React Native • Firebase • TypeScript</text>
+</svg>
