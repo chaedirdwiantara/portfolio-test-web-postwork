@@ -22,7 +22,7 @@ const Hero = () => {
     }, 3000);
 
     return () => clearInterval(roleInterval);
-  }, []);
+  }, [roles.length]);
 
   const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
@@ -61,14 +61,14 @@ const Hero = () => {
             isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
           }`}>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-4">
-              Hi, I'm{' '}
+              Hi, I&apos;m{' '}
               <span className="bg-gradient-to-r from-blue-600 to-purple-600 bg-clip-text text-transparent">
                 John Doe
               </span>
             </h1>
             <div className="h-16 flex items-center justify-center">
               <h2 className="text-xl sm:text-2xl lg:text-3xl text-gray-600 font-medium">
-                I'm a{' '}
+                I&apos;m a{' '}
                 <span className="text-blue-600 font-semibold transition-all duration-500">
                   {roles[currentRole]}
                 </span>

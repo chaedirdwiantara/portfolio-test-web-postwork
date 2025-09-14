@@ -1,7 +1,6 @@
 'use client';
 
 import { useEffect, useState, useRef } from 'react';
-import Image from 'next/image';
 
 const Projects = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -214,7 +213,7 @@ const Projects = () => {
           isVisible ? 'translate-y-0 opacity-100' : 'translate-y-10 opacity-0'
         }`}>
           <p className="text-gray-600 mb-6">
-            Interested in working together? Let's create something amazing!
+            Interested in working together? Let&apos;s create something amazing!
           </p>
           <button
             onClick={() => {

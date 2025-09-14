@@ -201,7 +201,7 @@ const Skills = () => {
               { name: 'AWS Cloud Practitioner', issuer: 'Amazon', year: '2023' },
               { name: 'JavaScript Algorithms', issuer: 'freeCodeCamp', year: '2022' },
               { name: 'Full Stack Development', issuer: 'Coursera', year: '2022' }
-            ].map((cert, index) => (
+            ].map((cert) => (
               <div key={cert.name} className="bg-white p-4 rounded-lg shadow-md border border-gray-100 hover:shadow-lg transition-shadow">
                 <div className="text-center">
                   <div className="text-2xl mb-2">🏆</div>

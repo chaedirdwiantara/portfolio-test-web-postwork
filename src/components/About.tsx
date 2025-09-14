@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useState, useRef } from 'react';
+import { useEffect, useState, useRef, useMemo } from 'react';
 
 const About = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -12,12 +12,12 @@ const About = () => {
   });
   const sectionRef = useRef<HTMLDivElement>(null);
 
-  const stats = [
+  const stats = useMemo(() => [
     { label: 'Projects Completed', value: 25, key: 'projects' },
     { label: 'Years Experience', value: 3, key: 'experience' },
     { label: 'Happy Clients', value: 15, key: 'clients' },
     { label: 'Technologies', value: 12, key: 'technologies' }
-  ];
+  ], []);
 
   useEffect(() => {
     const observer = new IntersectionObserver(
@@ -53,7 +53,7 @@ const About = () => {
     }
 
     return () => observer.disconnect();
-  }, []);
+  }, [stats]);
 
   return (
     <section id="about" className="py-20 bg-white" ref={sectionRef}>
@@ -78,9 +78,9 @@ const About = () => {
             </h3>
             <div className="space-y-4 text-gray-600 leading-relaxed">
               <p>
-                I'm a dedicated full-stack developer with a passion for creating 
+                I&apos;m a dedicated full-stack developer with a passion for creating 
                 innovative web solutions. My journey in programming started 3 years ago, 
-                and since then, I've been constantly learning and evolving with the 
+                and since then, I&apos;ve been constantly learning and evolving with the 
                 latest technologies.
               </p>
               <p>
@@ -90,7 +90,7 @@ const About = () => {
                 make a difference.
               </p>
               <p>
-                When I'm not coding, you can find me exploring new technologies, 
+                When I&apos;m not coding, you can find me exploring new technologies, 
                 contributing to open-source projects, or sharing knowledge with the 
                 developer community.
               </p>
@@ -128,7 +128,7 @@ const About = () => {
             isVisible ? 'translate-x-0 opacity-100' : 'translate-x-10 opacity-0'
           }`}>
             <div className="grid grid-cols-2 gap-6">
-              {stats.map((stat, index) => (
+              {stats.map((stat) => (
                 <div 
                   key={stat.label}
                   className="bg-gradient-to-br from-blue-50 to-purple-50 p-6 rounded-xl text-center hover:shadow-lg transition-all duration-300 hover:scale-105"

@@ -112,7 +112,7 @@ const Contact = () => {
       
       // Reset success message after 5 seconds
       setTimeout(() => setSubmitStatus('idle'), 5000);
-    } catch (error) {
+    } catch (_error) {
       setSubmitStatus('error');
       setTimeout(() => setSubmitStatus('idle'), 5000);
     } finally {
@@ -159,7 +159,7 @@ const Contact = () => {
           </h2>
           <div className="w-20 h-1 bg-gradient-to-r from-blue-600 to-purple-600 mx-auto rounded-full mb-6"></div>
           <p className="text-lg text-gray-600 max-w-2xl mx-auto">
-            Have a project in mind or want to collaborate? I'd love to hear from you!
+            Have a project in mind or want to collaborate? I&apos;d love to hear from you!
           </p>
         </div>
 
@@ -170,10 +170,10 @@ const Contact = () => {
           }`}>
             <div className="mb-8">
               <h3 className="text-2xl font-bold text-gray-900 mb-4">
-                Let's Start a Conversation
+                Let&apos;s Start a Conversation
               </h3>
               <p className="text-gray-600 leading-relaxed mb-6">
-                I'm always open to discussing new opportunities, creative projects, 
+                I&apos;m always open to discussing new opportunities, creative projects, 
                 or potential collaborations. Whether you have a question about my work 
                 or just want to say hello, feel free to reach out!
               </p>
@@ -346,7 +346,7 @@ const Contact = () => {
                 {submitStatus === 'success' && (
                   <div className="p-4 bg-green-50 border border-green-200 rounded-lg">
                     <p className="text-green-800 text-center">
-                      ✅ Message sent successfully! I'll get back to you soon.
+                      ✅ Message sent successfully! I&apos;ll get back to you soon.
                     </p>
                   </div>
                 )}

@@ -42,7 +42,7 @@ const Footer = () => {
             </button>
             <p className="text-gray-400 mb-6 leading-relaxed">
               Full-stack developer passionate about creating amazing web experiences 
-              with modern technologies. Let's build something great together!
+              with modern technologies. Let&apos;s build something great together!
             </p>
             
             {/* Social Links */}
